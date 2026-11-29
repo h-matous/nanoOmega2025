@@ -1,0 +1,8 @@
+unnamed package
+game
+game.farm
+game.market
+game.player
+game.player.playerActions
+game.ui
+game.ui.terminalUI
